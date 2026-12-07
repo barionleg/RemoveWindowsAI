@@ -178,7 +178,10 @@ https://github.com/barionleg/RemoveWindowsAI/commits/main/
 
 If you would like to support my work consider donating :)
 
-[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/barionleg)
+[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://www.buymeacoffee.com/cardiffeleo)
+
+<img width="70" height="70" alt="bmc_qr" src="https://github.com/user-attachments/assets/da5dc60a-2c06-410a-a479-e62f60662bbd" />
+
 
 
 ### Join The Discord
