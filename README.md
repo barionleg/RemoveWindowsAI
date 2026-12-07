@@ -3,7 +3,7 @@
 The current 25H2 build of Windows 11 and future builds will include increasingly more AI features and components. This script aims to remove ALL of these features to improve user experience, privacy and security. 
 
 <!--<img width="150" alt="AI-Explorer-icon" src="https://github.com/zoicware/RemoveWindowsAI/assets/118035521/33efb033-c935-416c-977d-777bb69a3737">-->
-<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/49ed75ff-c0b4-4799-9377-f7f69909bdb7" />
+<img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/49ed75ff-c0b4-4799-9377-f7f69909bdb7" />
 
 
 
