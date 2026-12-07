@@ -104,7 +104,7 @@ function Run-Trusted([String]$command, $psversion) {
         # if ($rs -or $Ex) { exit }
     } 
     # lean & mean snippet by AveYo; refined by RapidOS [haslate]
-    # zoicware change log:
+    # barionleg change log:
     # changed start-process to wshell run to avoid the first powershell instance window from flashing
 
 
