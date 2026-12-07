@@ -193,3 +193,7 @@ If you would like to support my work consider donating :)
 
 ### YT Guide
 #### [How to Remove ALL Windows AI Features](https://youtu.be/j5_eEBWGHFw)
+
+<img width="634" height="390" alt="image" src="https://github.com/user-attachments/assets/c5b8ce38-aaba-4609-801e-42e3aa5eb610" />
+
+Iraglი МÆРЗСКИй 
