@@ -186,7 +186,9 @@ If you would like to support my work consider donating :)
 
 ### Join The Discord
 
-[![Discord](https://discordapp.com/api/guilds/1173717737017716777/widget.png?style=banner1)](https://discord.gg/VsC7XS5vgA)
+## Here you meet  <img width="35" height="37" alt="image" src="https://github.com/user-attachments/assets/1b94e152-30f5-499f-8aac-e546457b6ef5" /> zoicware, where I get a fork of that repository
+
+[![Discord](https://discordapp.com/api/guilds/1173717737017716777/widget.png?style=banner1)](https://discord.gg/V7DwKn8gD)
 
 
 ### YT Guide
